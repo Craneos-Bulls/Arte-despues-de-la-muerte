@@ -4,35 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catálogo Cráneos Bulls</title>
-<meta name="description" content="Cráneos de toro tallados a mano, lámparas de hueso, cuernos vikingos y copas en cuerno para whisky. Todo se hace sobre pedido.">
+<meta name="description" content="Cráneos de toro tallados a mano, lámparas de hueso, cuernos vikingos, copas en cuerno, báculos y más. Todo se hace sobre pedido.">
 <link rel="icon" href="img/marca.png">
+<link rel="preload" href="runas-bulls.woff" as="font" type="font/woff" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Grenze+Gotisch:wght@700;800&family=Grenze:ital,wght@0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 /* VOICE  occasion: an artisan's shop window at night, hushed and warm
-   IDEA   a carved bull-skull lamp set in a Norse runestone: dark stone, bone ink, light leaking through the cuts
-   PICTURE the lit mandala skull inside an arched runestone whose band spells the brand in runes
+   IDEA   a Norse runestone in a carved-bone workshop: every word is cut in rune-shaped letters, light leaks through the cuts
+   PICTURE the artisan holding the carved "Texas" skull inside a glowing ring of real runes, like the brand's medallion
    COLOUR umber-black ground, bone ink, honey light for prices and glow, oxblood for the order band and active filters
-   TYPE   Grenze Gotisch for the name, Grenze for titles, Alegreya Sans for text, prices and controls
-   LAYOUT laptop: runestone left, name, prices and actions right; phone: name, runestone, prices, actions */
-:root{color-scheme:dark;--bg:#110d0a;--bg2:#19130f;--ink:#efe4cc;--mute:#bcae94;--line:rgba(239,228,204,.16);--glow:#f2a744;--blood:#8f2319;--ox:#4a120d;--t:"Grenze",Cardo,Georgia,serif;--g:"Grenze Gotisch","Grenze",Cardo,Georgia,serif;--b:"Alegreya Sans","Fira Sans",system-ui,sans-serif}
+   TYPE   Runas Bulls (rune-shaped Latin letters drawn for this page) everywhere; Alegreya Sans only where people type
+   LAYOUT laptop: medallion left, name, prices and actions right; phone: name, medallion, prices, actions */
+@font-face{font-family:"Runas Bulls";src:url("runas-bulls.woff") format("woff");font-display:swap}
+:root{color-scheme:dark;font-synthesis:none;--bg:#110d0a;--bg2:#19130f;--ink:#efe4cc;--mute:#bcae94;--line:rgba(239,228,204,.16);--glow:#f2a744;--blood:#8f2319;--ox:#4a120d;--r:"Runas Bulls","Alegreya Sans",system-ui,sans-serif;--b:"Alegreya Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--r);letter-spacing:.03em;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:var(--t);font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h2{font-size:clamp(34px,4.6vw,52px)}
+h1,h2,h3,b,strong{font-weight:400}
+h1,h2,h3{font-family:var(--r);line-height:1.05;letter-spacing:.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,54px)}
 p{margin:0}
+sup{font:500 .5em var(--b);margin-left:.1em;vertical-align:super;letter-spacing:0}
 .band{padding-block:clamp(48px,6vw,92px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:#1a120c;font:700 16px/1.1 var(--b);white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:2px 22px 0;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:#1a120c;font:400 17px/1.1 var(--r);letter-spacing:.04em;white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .btn:hover{background:#ffd79a;border-color:#ffd79a}
 .btn.ghost{background:transparent;color:var(--ink);border-color:rgba(239,228,204,.45)}
 .btn.ghost:hover{border-color:var(--glow);color:#ffd79a}
-.price{font-weight:700;color:var(--glow);white-space:nowrap}
+.price{color:var(--glow);white-space:nowrap}
 :focus-visible{outline:2px solid var(--glow);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -43,63 +47,60 @@ p{margin:0}
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;min-height:66px;padding:8px max(5vw,16px);background:rgba(17,13,10,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none}
 .brand img{width:50px;height:auto}
-.brand b{font:800 27px/1 var(--g);white-space:nowrap}
-.brand sup,.fName sup{font:500 12px var(--b);margin-left:2px}
+.brand b{font-size:24px;letter-spacing:.06em;white-space:nowrap}
 .top nav{display:flex}
-.top nav a{padding:12px;color:var(--mute);text-decoration:none;font-weight:500}
+.top nav a{padding:12px;color:var(--mute);text-decoration:none}
 .top nav a:hover{color:var(--ink)}
-.top .btn{flex:none;min-height:44px;padding:0 16px}
-@media(max-width:860px){.top nav .p{display:none}}
+.top .btn{flex:none;min-height:44px;padding:2px 16px 0}
 .top .s{display:none}
-@media(max-width:640px){.brand b,.top .l,.top nav .p{display:none}.top .s{display:inline}.top{gap:4px}.top nav a{padding:12px 8px}}
+@media(max-width:860px){.top nav .p{display:none}}
+@media(max-width:640px){.brand b,.top .l{display:none}.top .s{display:inline}.top{gap:4px}.top nav a{padding:12px 8px}}
 </style>
 <header class="top">
-<a class="brand" href="#inicio" aria-label="Cráneos Bulls, ir al inicio"><img src="img/marca.png" alt="" width="50" height="42"><b>Cráneos Bulls<sup>®</sup></b></a>
+<a class="brand" href="#inicio" aria-label="Cráneos Bulls, ir al inicio"><img src="img/marca.png" alt="" width="50" height="42"><b>CRÁNEOS BULLS<sup>®</sup></b></a>
 <nav aria-label="Secciones"><a href="#catalogo">Catálogo</a><a href="#taller">Taller</a><a class="p" href="#pedidos">Pedidos</a></nav>
 <a class="btn" href="#pedidos"><span class="l">Hacer tu pedido</span><span class="s">Pedir</span></a>
 </header>
 
 <style>
-.hero{background:radial-gradient(48% 62% at 26% 52%,rgba(242,167,68,.15),transparent 72%),var(--bg)}
-.heroIn{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:"pic ." "pic title" "pic body" "pic .";column-gap:clamp(28px,5.5vw,84px)}
-.hero h1{grid-area:title;font:800 clamp(58px,9.2vw,134px)/.9 var(--g);letter-spacing:0}
-.stone{grid-area:pic;margin:0;align-self:center}
-.stone svg{display:block;width:100%;height:auto;max-height:min(76svh,700px);margin:0 auto}
-.heroTxt{grid-area:body;padding-top:20px}
-.tag{font:italic 400 clamp(22px,2.3vw,28px)/1.2 var(--t);color:var(--mute)}
-.lead{margin-top:16px;max-width:33em}
+.hero{background:radial-gradient(46% 60% at 25% 50%,rgba(242,167,68,.14),transparent 72%),var(--bg)}
+.heroIn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:"pic ." "pic title" "pic body" "pic .";column-gap:clamp(28px,5vw,72px)}
+.hero h1{grid-area:title;font-size:clamp(52px,7.6vw,112px);line-height:.95;letter-spacing:.04em}
+.medal{grid-area:pic;margin:0;align-self:center}
+.medal svg{display:block;width:100%;height:auto;max-height:min(80svh,640px);margin:0 auto}
+.heroTxt{grid-area:body;padding-top:18px}
+.tag{font-size:clamp(22px,2.3vw,28px);line-height:1.2;color:var(--mute)}
+.lead{margin-top:16px;max-width:34em}
 .prices{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
 .prices a{display:flex;align-items:baseline;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line);text-decoration:none}
-.prices .n{flex:0 1 auto;font:600 22px/1.2 var(--t)}
+.prices .n{flex:0 1 auto;font-size:22px;line-height:1.2}
 .prices i{flex:1 1 16px;border-bottom:1px dotted rgba(239,228,204,.32)}
-.prices .price{flex:none;font-size:19px;font-variant-numeric:tabular-nums}
+.prices .price{flex:none;font-size:21px}
 .prices a:hover .n{color:#ffd79a}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .runeBand{animation:breathe 6s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:.7}40%{opacity:1}65%{opacity:.84}}
-@media(max-width:640px){.heroIn{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"title" "pic" "body"}.hero h1{margin-bottom:20px}.stone svg{width:min(100%,370px);max-height:none}.heroTxt{padding-top:26px}.hero.band{padding-top:28px}}
+@media(max-width:640px){.heroIn{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"title" "pic" "body"}.hero.band{padding-top:28px}.hero h1{margin-bottom:14px}.medal svg{width:min(100%,420px);max-height:none}.heroTxt{padding-top:22px}}
 </style>
 <section class="band hero" id="inicio">
 <div class="wrap heroIn">
-<h1>Cráneos Bulls</h1>
-<figure class="stone">
-<svg viewBox="0 0 520 760" role="img" aria-label="Lámpara de cráneo de toro con mandala calado, encendida, dentro de un arco de piedra con una banda de runas">
+<h1>CRÁNEOS BULLS<sup>®</sup></h1>
+<figure class="medal">
+<svg viewBox="0 0 640 640" role="img" aria-label="El artesano de Cráneos Bulls sostiene un cráneo de toro tallado con la palabra Texas, dentro de un anillo de runas">
 <defs>
-<radialGradient id="sg" cx="50%" cy="26%" r="82%"><stop offset="0" stop-color="#2e241c"/><stop offset=".55" stop-color="#1d1712"/><stop offset="1" stop-color="#130f0c"/></radialGradient>
-<clipPath id="ac"><path d="M56 760V260A204 204 0 0 1 464 260V760Z"/></clipPath>
-<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset=".74" stop-color="#130f0c" stop-opacity="0"/><stop offset="1" stop-color="#130f0c" stop-opacity=".92"/></linearGradient>
+<radialGradient id="mg" cx="50%" cy="48%" r="52%"><stop offset="0" stop-color="#2b211a"/><stop offset=".72" stop-color="#18120e"/><stop offset="1" stop-color="#110d0a" stop-opacity="0"/></radialGradient>
 <g id="rb"></g>
 </defs>
-<path d="M8 760V260A252 252 0 0 1 512 260V760Z" fill="url(#sg)" stroke="rgba(239,228,204,.2)" stroke-width="1.5"/>
-<path d="M19 760V260A241 241 0 0 1 501 260V760M45 760V260A215 215 0 0 1 475 260V760" fill="none" stroke="rgba(239,228,204,.3)"/>
+<circle cx="320" cy="320" r="318" fill="url(#mg)"/>
+<circle cx="320" cy="320" r="304" fill="none" stroke="rgba(239,228,204,.3)"/>
+<circle cx="320" cy="320" r="270" fill="none" stroke="rgba(239,228,204,.3)"/>
 <g class="runeBand" fill="none" stroke-linecap="square"><use href="#rb" stroke="#f2a744" stroke-opacity=".28" stroke-width="2.8"/><use href="#rb" stroke="#ffd08a" stroke-width="1.1"/></g>
-<g clip-path="url(#ac)"><image href="img/hero.webp" x="56" y="56" width="408" height="704" preserveAspectRatio="xMidYMid slice"/><rect x="56" y="56" width="408" height="704" fill="url(#fb)"/></g>
-<path d="M56 760V260A204 204 0 0 1 464 260V760" fill="none" stroke="rgba(239,228,204,.22)"/>
+<image href="img/hero-artesano.webp" x="62" y="66" width="516" height="505" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 </figure>
 <div class="heroTxt">
 <p class="tag">Arte después de la muerte</p>
-<p class="lead">Cráneos de toro tallados a mano, lámparas de hueso que se encienden por dentro, cuernos vikingos y copas en cuerno. Todo se hace sobre pedido.</p>
+<p class="lead">Cráneos de toro tallados a mano, lámparas de hueso que se encienden por dentro, cuernos vikingos, copas en cuerno, báculos y más. Todo se hace sobre pedido.</p>
 <ul class="prices">
 <li><a href="#catalogo" data-go="craneos"><span class="n">Cráneos tallados</span><i></i><span class="price">desde $750.000</span></a></li>
 <li><a href="#catalogo" data-go="cuernos"><span class="n">Cuernos vikingos</span><i></i><span class="price">desde $180.000</span></a></li>
@@ -114,8 +115,8 @@ p{margin:0}
 .catHead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 56px;align-items:end}
 .catHead p{max-width:40em;color:var(--mute)}
 .chips{display:flex;gap:8px;margin-top:28px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
-.chip{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:500 16px/1 var(--b);cursor:pointer}
-.chip span{margin-left:6px;font-size:14px;color:var(--mute)}
+.chip{flex:none;min-height:44px;padding:2px 16px 0;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:400 16px/1 var(--r);letter-spacing:.04em;cursor:pointer}
+.chip span{margin-left:6px;color:var(--mute)}
 .chip:hover{border-color:rgba(242,167,68,.6)}
 .chip[aria-pressed=true]{background:var(--blood);border-color:var(--blood)}
 .chip[aria-pressed=true] span{color:var(--ink)}
@@ -125,30 +126,35 @@ p{margin:0}
 .card.wide{grid-column:span 2}
 .media{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:#0b0806}
 .wide .media{aspect-ratio:auto;flex:1 1 auto;min-height:200px}
-.wide .media img{position:absolute;inset:0}
 .media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.wide .media img{position:absolute;inset:0}
+.wide .cBody{flex:none}
 .card:hover .media img{transform:scale(1.04)}
 .media::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,transparent 60%,rgba(8,6,4,.45));pointer-events:none}
-.more{position:absolute;z-index:1;left:10px;top:10px;padding:3px 9px;border-radius:999px;background:rgba(17,13,10,.82);font-size:13px}
-.cBody{display:flex;flex:1 0 auto;flex-direction:column;gap:1px;padding:12px 14px 14px}
-.cName{font:600 22px/1.2 var(--t);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cKind{font-size:14px;color:var(--mute)}
-.cBody .price{margin-top:auto;padding-top:6px}
+.more{position:absolute;z-index:1;left:10px;top:10px;padding:3px 10px 1px;border-radius:999px;background:rgba(17,13,10,.82);font-size:14px}
+.cBody{display:flex;flex:1 0 auto;flex-direction:column;gap:2px;padding:12px 14px 14px}
+.cBrand{font-size:14px;letter-spacing:.08em;color:var(--glow)}
+.cName{font-size:22px;line-height:1.15}
+.cKind{font-size:15px;line-height:1.35;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cBody .price{margin-top:auto;padding-top:8px;font-size:18px}
 .idea .media{display:grid;place-items:center;color:var(--glow);background:radial-gradient(circle at 50% 50%,rgba(242,167,68,.2),transparent 62%),#120d0a}
-.note{margin-top:22px;font-size:14px;color:var(--mute)}
+.note{margin-top:22px;font-size:15px;color:var(--mute)}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.catHead{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wide .media{aspect-ratio:3/2;flex:none;min-height:0}.cName{font-size:19px;white-space:normal}.cBody{padding:10px 11px 12px}}
+@media(max-width:760px){.catHead{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wide .media{aspect-ratio:3/2;flex:none;min-height:0}.cName{font-size:19px}.cBrand{font-size:13px}.cKind{font-size:14px}.cBody{padding:10px 11px 12px}}
 </style>
 <section class="band" id="catalogo">
 <div class="wrap">
 <div class="catHead"><h2>Catálogo</h2><p>Piezas que ya salieron del taller. Úsalas como referencia: tu pedido se talla nuevo, con el diseño, el tamaño y el acabado que acordemos.</p></div>
 <div class="chips" id="chips" role="group" aria-label="Filtrar piezas">
 <button class="chip" type="button" data-f="todo" aria-pressed="true">Todo<span></span></button>
-<button class="chip" type="button" data-f="craneos" aria-pressed="false">Cráneos tallados<span></span></button>
+<button class="chip" type="button" data-f="craneos" aria-pressed="false">Cráneos Tallados<span></span></button>
+<button class="chip" type="button" data-f="cuernos" aria-pressed="false">Cuernos Vikingos<span></span></button>
+<button class="chip" type="button" data-f="copas" aria-pressed="false">Copas en Cuerno<span></span></button>
+<button class="chip" type="button" data-f="naturales" aria-pressed="false">Cráneos Naturales<span></span></button>
+<button class="chip" type="button" data-f="cabras" aria-pressed="false">Cráneos de Cabra<span></span></button>
+<button class="chip" type="button" data-f="mandibulas" aria-pressed="false">Mandíbulas<span></span></button>
+<button class="chip" type="button" data-f="baculos" aria-pressed="false">Báculos<span></span></button>
 <button class="chip" type="button" data-f="lamparas" aria-pressed="false">Lámparas<span></span></button>
-<button class="chip" type="button" data-f="cuernos" aria-pressed="false">Cuernos vikingos<span></span></button>
-<button class="chip" type="button" data-f="copas" aria-pressed="false">Copas para whisky<span></span></button>
-<button class="chip" type="button" data-f="otras" aria-pressed="false">Otras piezas<span></span></button>
 </div>
 <div class="grid" id="grid"></div>
 <p class="note">Toca una pieza para verla completa y pedirla. Donde dice «desde», el valor final depende del tamaño, el diseño y los acabados.</p>
@@ -162,11 +168,11 @@ p{margin:0}
 .tTxt .m{color:var(--mute)}
 .dets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 0;padding:0;list-style:none}
 .dets img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
-.dets b{display:block;margin-top:10px;font:600 22px/1.15 var(--t)}
-.dets span{display:block;font-size:15px;color:var(--mute)}
+.dets b{display:block;margin-top:10px;font-size:22px;line-height:1.15}
+.dets span{display:block;font-size:15px;line-height:1.4;color:var(--mute)}
 .tImg{margin:0}
-.tImg img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:6px;border:1px solid var(--line)}
-.tImg figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
+.tImg img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px;border:1px solid var(--line)}
+.tImg figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
 @media(max-width:760px){.tGrid{grid-template-columns:minmax(0,1fr)}.tImg{order:-1}.dets{gap:10px}.dets b{font-size:19px}.dets span{font-size:14px}}
 </style>
 <section class="band taller" id="taller">
@@ -174,14 +180,14 @@ p{margin:0}
 <div class="tTxt">
 <h2>Hecho a mano en el taller</h2>
 <p>Cada pieza se dibuja y se talla a mano. En las lámparas el hueso se cala hasta que deja pasar la luz, y al encenderlas cada corte brilla.</p>
-<p class="m">Tallamos runas, Vegvísir, Valknut, nudos celtas, mandalas, animales y nombres. Por eso no hay dos piezas iguales, ni siquiera cuando pides un diseño del catálogo.</p>
+<p class="m">Tallamos runas, Vegvísir, Valknut, nudos celtas, mandalas, animales, nombres y logos de negocios. Por eso no hay dos piezas iguales, ni siquiera cuando pides un diseño del catálogo.</p>
 <ul class="dets">
 <li><img src="img/det-calado.webp" alt="Detalle de un cráneo calado con la luz saliendo por los cortes" loading="lazy" width="480" height="480"><b>Calado</b><span>El hueso se abre para que pase la luz.</span></li>
 <li><img src="img/det-relieve.webp" alt="Detalle de un Valknut y un Vegvísir tallados en relieve sobre cuerno" loading="lazy" width="480" height="480"><b>Relieve</b><span>Símbolos levantados sobre el cuerno.</span></li>
 <li><img src="img/det-grabado.webp" alt="Detalle de un ángel grabado sobre un cuerno oscuro" loading="lazy" width="480" height="480"><b>Grabado</b><span>Figuras finas sobre la superficie.</span></li>
 </ul>
 </div>
-<figure class="tImg"><img src="img/f/vegvisir-celta.webp" alt="Cráneo con Vegvísir tallado, encendido sobre la mesa del taller entre herramientas" loading="lazy" width="900" height="1600"><figcaption>Un Vegvísir celta recién encendido en el taller.</figcaption></figure>
+<figure class="tImg"><img src="img/f/taller-artesano.webp" alt="El artesano en su taller sostiene una lámpara de cráneo de cabra con los cuernos encendidos" loading="lazy" width="900" height="1600"><figcaption>En el taller, con una lámpara de cráneo de cabra recién encendida.</figcaption></figure>
 </div>
 </section>
 
@@ -191,24 +197,24 @@ p{margin:0}
 .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:20px}
 .steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
 .rn{display:grid;place-items:center;width:48px;height:60px;border:1px solid rgba(239,228,204,.32);border-radius:4px;background:rgba(0,0,0,.22);color:var(--glow)}
-.steps h3{font-size:22px;line-height:1.2}
+.steps h3{font-size:23px;line-height:1.2}
 .steps p{margin-top:4px;color:var(--mute)}
 .soc{display:grid;gap:10px;margin-top:32px}
 .soc a{display:flex;align-items:center;gap:14px;min-height:62px;padding:10px 16px;border:1px solid rgba(239,228,204,.28);border-radius:6px;background:rgba(0,0,0,.2);text-decoration:none;transition:border-color .2s}
 .soc a:hover{border-color:var(--glow)}
 .soc svg{flex:none;width:26px;height:26px}
-.soc b{display:block;font-weight:700}
+.soc b{display:block}
 .soc span{font-size:15px;color:var(--mute)}
 .builder{display:grid;gap:14px;padding:clamp(20px,3vw,32px);background:var(--bg);border:1px solid rgba(239,228,204,.2);border-radius:8px}
-.builder h3{font-size:clamp(30px,3.2vw,38px)}
-.builder label{display:block;margin-bottom:6px;font-weight:500}
-.builder select,.builder input,.builder textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid rgba(239,228,204,.3);border-radius:4px;background:#0a0705;color:var(--ink);font:16px/1.4 var(--b)}
+.builder h3{font-size:clamp(30px,3.2vw,40px)}
+.builder label{display:block;margin-bottom:6px}
+.builder select,.builder input,.builder textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid rgba(239,228,204,.3);border-radius:4px;background:#0a0705;color:var(--ink);font:16px/1.4 var(--b);letter-spacing:0}
 .builder textarea{min-height:92px;resize:vertical}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .ref{display:flex;align-items:center;gap:8px;padding:4px 4px 4px 12px;border:1px solid rgba(242,167,68,.5);border-radius:6px;font-size:15px}
 .ref b{color:var(--glow)}
-.ref button{margin-left:auto;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:24px;cursor:pointer}
-.msg{min-height:124px;padding:14px 16px;border-radius:4px;background:#eadcbf;color:#22170f;white-space:pre-wrap;font:16px/1.5 var(--b)}
+.ref button{margin-left:auto;flex:none;width:44px;height:44px;border:0;background:none;color:var(--ink);font:24px var(--b);cursor:pointer}
+.msg{min-height:124px;padding:14px 16px;border-radius:4px;background:#eadcbf;color:#22170f;white-space:pre-wrap;font:16px/1.5 var(--b);letter-spacing:0}
 .bBtns{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:860px){.pGrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}.bBtns .btn{flex:1 1 100%}}
@@ -218,7 +224,7 @@ p{margin:0}
 <div>
 <h2>Cómo hacer tu pedido</h2>
 <ol class="steps">
-<li><span class="rn" data-r="F" aria-hidden="true"></span><div><h3>Escoge una referencia o trae tu idea</h3><p>Una pieza del catálogo, un símbolo, un animal o un nombre.</p></div></li>
+<li><span class="rn" data-r="F" aria-hidden="true"></span><div><h3>Escoge una referencia o trae tu idea</h3><p>Una pieza del catálogo, un símbolo, un animal, un nombre o el logo de tu negocio.</p></div></li>
 <li><span class="rn" data-r="U" aria-hidden="true"></span><div><h3>Escríbenos</h3><p>Por Instagram, Facebook o TikTok. Aquí puedes armar el mensaje y copiarlo.</p></div></li>
 <li><span class="rn" data-r="TH" aria-hidden="true"></span><div><h3>Acordamos el diseño y el precio</h3><p>Tamaño, acabado y si la pieza lleva luz.</p></div></li>
 <li><span class="rn" data-r="A" aria-hidden="true"></span><div><h3>Se talla tu pieza</h3><p>A mano y solo para ti, porque todo se hace sobre pedido.</p></div></li>
@@ -232,7 +238,7 @@ p{margin:0}
 <form class="builder" id="builder" novalidate>
 <h3>Arma tu mensaje</h3>
 <div class="ref" id="ref" hidden><span>Referencia: <b id="refName"></b></span><button type="button" id="refX" aria-label="Quitar la referencia">×</button></div>
-<div><label for="fPieza">Pieza</label><select id="fPieza"><option>Cráneo tallado</option><option selected>Cráneo lámpara</option><option>Cuerno vikingo</option><option>Copa para whisky</option><option>Dije en cuerno</option><option>Otra pieza</option></select></div>
+<div><label for="fPieza">Pieza</label><select id="fPieza"><option>Cráneo tallado</option><option selected>Cráneo lámpara</option><option>Cuerno vikingo</option><option>Copa en cuerno</option><option>Cráneo natural</option><option>Cráneo de cabra</option><option>Lámpara en mandíbulas</option><option>Báculo ancestral</option><option>Otra pieza</option></select></div>
 <div><label for="fIdea">Diseño o idea</label><textarea id="fIdea" placeholder="Ej.: Vegvísir con runas de mi nombre, acabado negro, que se encienda"></textarea></div>
 <div class="two"><div><label for="fNombre">Tu nombre</label><input id="fNombre" autocomplete="given-name"></div><div><label for="fCiudad">Ciudad</label><input id="fCiudad" autocomplete="address-level2"></div></div>
 <div class="msg" id="msg" aria-live="polite"></div>
@@ -244,27 +250,27 @@ p{margin:0}
 <style>
 .foot{background:#0a0706;border-top:1px solid var(--line)}
 .fGrid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px 56px;align-items:center}
-.fBrand{display:flex;align-items:center;gap:16px}
-.fBrand img{width:92px;height:auto}
-.fName{font:800 34px/1 var(--g)}
-.fTag{margin-top:4px;font:italic 400 19px/1.2 var(--t);color:var(--mute)}
+.fBrand{display:flex;align-items:center;gap:18px}
+.fBrand img{width:118px;height:auto;border-radius:50%;border:1px solid var(--line)}
+.fName{font-size:30px;line-height:1;letter-spacing:.06em}
+.fTag{margin-top:6px;font-size:18px;color:var(--mute)}
 .fRunes{margin-top:10px;color:var(--glow);opacity:.75}
 .fLinks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px}
-.fLinks a{display:inline-block;padding:8px 0;text-decoration:none;font-weight:700}
-.fLinks span{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.fLinks a{display:inline-block;padding:8px 0;text-decoration:none}
+.fLinks span{display:block;font-size:15px;color:var(--mute)}
 .fLinks a:hover span{color:var(--ink)}
-.fSmall{font-size:14px;color:var(--mute);text-align:right}
+.fSmall{font-size:15px;color:var(--mute);text-align:right}
 @media(max-width:860px){.fGrid{grid-template-columns:minmax(0,1fr)}.fSmall{text-align:left}}
 </style>
 <footer class="band foot">
 <div class="wrap fGrid">
-<div class="fBrand"><img src="img/marca.png" alt="" width="92" height="77"><div><p class="fName">Cráneos Bulls<sup>®</sup></p><p class="fTag">Arte después de la muerte</p><p class="fRunes" id="fRunes"></p></div></div>
+<div class="fBrand"><img src="img/emblema.webp" alt="Emblema de Cráneos Bulls: cráneo de toro sobre un medallón de piedra con runas" width="118" height="118"><div><p class="fName">CRÁNEOS BULLS<sup>®</sup></p><p class="fTag">Arte después de la muerte</p><p class="fRunes" id="fRunes"></p></div></div>
 <ul class="fLinks">
 <li><a href="https://www.tiktok.com/@craneos_bulls" target="_blank" rel="noopener">TikTok<span>@craneos_bulls</span></a></li>
 <li><a href="https://www.instagram.com/craneos__bulls/" target="_blank" rel="noopener">Instagram<span>@craneos__bulls</span></a></li>
 <li><a href="https://www.facebook.com/jonny.henao.376/" target="_blank" rel="noopener">Facebook<span>Cráneos Bulls Vikings</span></a></li>
 </ul>
-<p class="fSmall">Todo se hace sobre pedido.<br>© 2026 Cráneos Bulls®</p>
+<p class="fSmall">Todo se hace sobre pedido.<br>© 2026 Cráneos Bulls<sup>®</sup></p>
 </div>
 </footer>
 
@@ -273,23 +279,24 @@ p{margin:0}
 .lbBox{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);width:min(1160px,100%);max-height:100%;background:var(--bg2);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .lbMedia{position:relative;display:grid;place-items:center;min-height:0;background:#080605}
 .lbMedia>img{width:100%;height:min(84svh,840px);object-fit:contain}
-.lbInfo{display:flex;flex-direction:column;gap:14px;max-height:min(84svh,840px);padding:clamp(22px,3vw,40px);overflow:auto}
-.lbKind{font-size:15px;color:var(--mute)}
-.lbInfo h3{font-size:clamp(34px,3.6vw,46px)}
-.lbInfo .price{font-size:22px}
-.lbNote,.lbHelp,.lbAlt{font-size:15px;color:var(--mute)}
+.lbInfo{display:flex;flex-direction:column;gap:12px;max-height:min(84svh,840px);padding:clamp(22px,3vw,40px);overflow:auto}
+.lbBrand{font-size:15px;letter-spacing:.08em;color:var(--glow)}
+.lbInfo h3{font-size:clamp(32px,3.4vw,44px)}
+.lbKind{font-size:19px}
+.lbInfo .price{font-size:24px}
+.lbBlurb,.lbNote,.lbHelp,.lbAlt{font-size:16px;color:var(--mute)}
 .lbAlt a{color:var(--ink)}
 .lbBtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .lbN{position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(17,13,10,.8);color:var(--ink);font:400 28px/1 var(--b);cursor:pointer}
 .lbN:hover{border-color:var(--glow)}
 .lbP{left:12px}
-.lbX{position:fixed;top:max(12px,env(safe-area-inset-top,0px));right:12px;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(17,13,10,.88);color:var(--ink);font:400 30px/1 var(--b);cursor:pointer}
 .lbNx{right:12px}
+.lbX{position:fixed;top:max(12px,env(safe-area-inset-top,0px));right:12px;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(17,13,10,.88);color:var(--ink);font:400 30px/1 var(--b);cursor:pointer}
 .thumbs{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:8px}
 .thumbs button{width:52px;height:68px;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;background:#000;cursor:pointer;opacity:.75}
 .thumbs button[aria-current=true]{border-color:var(--glow);opacity:1}
 .thumbs img{width:100%;height:100%;object-fit:cover}
-.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));z-index:70;max-width:calc(100% - 32px);padding:12px 18px;border-radius:6px;background:var(--ink);color:#1a120c;font-weight:500;opacity:0;transform:translate(-50%,16px);transition:opacity .25s,transform .25s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));z-index:70;max-width:calc(100% - 32px);padding:12px 18px 10px;border-radius:6px;background:var(--ink);color:#1a120c;opacity:0;transform:translate(-50%,16px);transition:opacity .25s,transform .25s;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media(max-width:820px){.lb{padding:0;place-items:stretch}.lbBox{display:block;width:100%;height:100%;max-height:none;border:0;border-radius:0;overflow:auto}.lbMedia>img{height:min(60svh,600px)}.lbInfo{max-height:none;overflow:visible}}
 </style>
@@ -297,10 +304,11 @@ p{margin:0}
 <div class="lbBox">
 <div class="lbMedia" id="lbMedia"><img id="lbImg" alt=""><button type="button" class="lbN lbP" id="lbPrev" aria-label="Pieza anterior">‹</button><button type="button" class="lbN lbNx" id="lbNext" aria-label="Pieza siguiente">›</button><div class="thumbs" id="lbThumbs"></div></div>
 <div class="lbInfo">
-<p class="lbKind" id="lbKind"></p>
+<p class="lbBrand">CRÁNEOS BULLS<sup>®</sup></p>
 <h3 id="lbName"></h3>
+<p class="lbKind" id="lbKind"></p>
 <p class="price" id="lbPrice"></p>
-<p id="lbDesc"></p>
+<p class="lbBlurb" id="lbBlurb"></p>
 <p class="lbNote">Es una pieza de referencia. La tuya se talla sobre pedido, así que sale única.</p>
 <div class="lbBtns"><a class="btn" id="lbIg" href="https://ig.me/m/craneos__bulls" target="_blank" rel="noopener">Pedir por Instagram</a><button type="button" class="btn ghost" id="lbCopy">Copiar mensaje</button><button type="button" class="btn ghost" id="lbCustom">Personalizar pedido</button><a class="btn ghost" id="lbWa" href="#" target="_blank" rel="noopener" hidden>WhatsApp</a></div>
 <p class="lbHelp">Al tocar «Pedir por Instagram» el mensaje se copia solo: pégalo en el chat.</p>
@@ -315,30 +323,64 @@ p{margin:0}
 {
 // Para activar WhatsApp, escribe el número con indicativo y sin espacios, por ejemplo '573001234567'.
 const WHATSAPP='';
-const PRICE={craneos:'Desde $750.000',cuernos:'Desde $180.000',copas:'$85.000',otras:'Precio a consultar'};
+const BRAND='CRÁNEOS BULLS®';
+const LINES={
+craneos:{name:'Cráneos Tallados',price:'Desde $750.000',blurb:'Cráneo de toro tallado a mano. En las lámparas el hueso se cala y la luz sale por cada corte.'},
+cuernos:{name:'Cuernos Vikingos',price:'Desde $180.000',blurb:'Cuerno de toro tallado a mano con runas y símbolos nórdicos.'},
+copas:{name:'Copas en Cuerno',price:'$85.000',blurb:'Copas en cuerno de toro para whisky, talladas a mano.'},
+naturales:{name:'Cráneos Naturales',price:'Precio a consultar',blurb:'Cráneo de toro natural, para dejarlo así o personalizarlo a tu gusto.'},
+cabras:{name:'Cráneos de Cabra',price:'Precio a consultar',blurb:'Piezas y lámparas con cráneo de cabra.'},
+mandibulas:{name:'Lámparas en Mandíbula',price:'Precio a consultar',blurb:'Lámpara en mandíbulas de búfalo y cuerno de toro.'},
+baculos:{name:'Báculos Ancestrales',price:'Precio a consultar',blurb:'Báculos ancestrales con cráneos de cabra y huesos de zorro.'}
+};
+const L='Cráneo lámpara';
 const ITEMS=[
-{id:'mandala',cat:'craneos',lamp:1,name:'Mandala',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Mandala calado en toda la frente y el hocico. Encendido, la luz sale por cada corte.',img:[['mandala-1','Lámpara de cráneo de toro con mandala calado, encendida en la pared'],['mandala-2','La misma lámpara vista de lado']]},
-{id:'vegvisir-celta',cat:'craneos',lamp:1,name:'Vegvísir celta',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Vegvísir en la frente y nudos celtas que bajan hasta el hocico, con cuernos oscuros.',img:[['vegvisir-celta','Cráneo lámpara con Vegvísir y nudos celtas, encendido en el taller']]},
-{id:'vegvisir-esmeralda',cat:'craneos',lamp:1,name:'Vegvísir esmeralda',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Vegvísir con piedras verdes incrustadas, cuernos negros y piel natural en la base de los cuernos. Se cuelga con cadena.',img:[['vegvisir-esmeralda','Lámpara de cráneo con Vegvísir, piedras verdes, cuernos negros y cadena']]},
-{id:'anillo-runico',cat:'craneos',lamp:1,name:'Anillo rúnico',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'El Vegvísir dentro de un anillo de runas, calado para que la luz pase entre los símbolos. Trenzado nórdico en el hocico.',img:[['anillo-runico','Cráneo con Vegvísir y anillo de runas, encendido por dentro en el taller']]},
-{id:'encaje-blanco',cat:'craneos',lamp:1,name:'Encaje blanco',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Calado fino como encaje, cuernos grabados con ángeles y base de madera tallada con el Valknut.',img:[['encaje-blanco','Cráneo blanco calado tipo encaje, encendido, con cuernos grabados y base de madera']]},
-{id:'cuernos-de-luz',cat:'craneos',lamp:1,name:'Cuernos de luz',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Aquí también se iluminan los cuernos. Rosas y hojas talladas en la frente.',img:[['cuernos-de-luz','Lámpara de cráneo con los cuernos iluminados y rosas talladas']]},
-{id:'gallo-negro',cat:'craneos',lamp:1,name:'Gallo negro',kind:'Cráneo lámpara',pieza:'Cráneo lámpara',desc:'Acabado negro con un gallo y follaje tallados, piedra turquesa en la frente y cuernos que se encienden.',img:[['gallo-negro','Cráneo negro tallado con un gallo, piedra turquesa y cuernos encendidos']]},
-{id:'buho-dorado',cat:'craneos',name:'Búho dorado',kind:'Cráneo decorativo',pieza:'Cráneo tallado',desc:'Búho tallado en relieve con acabado dorado envejecido y cuernos claros.',img:[['buho-dorado','Cráneo con un búho tallado en relieve y acabado dorado']]},
-{id:'a-pedido',cat:'craneos',lamp:1,name:'Nombre y emblema',kind:'Cráneo lámpara personalizado',pieza:'Cráneo lámpara',desc:'Un nombre y un emblema tallados a pedido, calados para que se enciendan. Trae los tuyos.',img:[['a-pedido','Cráneo lámpara con un nombre y un emblema tallados a pedido']]},
-{id:'cuerno-vegvisir',cat:'cuernos',name:'Cuerno Vegvísir',kind:'Cuerno vikingo',pieza:'Cuerno vikingo',desc:'Valknut, Vegvísir, la runa Tiwaz y cuervos tallados en relieve, con más runas hacia la punta.',img:[['cuerno-vegvisir','Cuerno vikingo tallado con Valknut, Vegvísir y runas, en un soporte']]},
-{id:'copas-runicas',cat:'copas',wide:1,name:'Copas rúnicas',kind:'Copas para whisky',pieza:'Copa para whisky',price:'$85.000 cada una',desc:'Copas en cuerno de toro talladas y pintadas a mano, en turquesa, rojo o tono natural.',img:[['copas-runicas','Ocho copas en cuerno talladas con color turquesa y rojo, sobre bases de madera']]},
-{id:'copa-soporte',cat:'copas',name:'Copa con soporte',kind:'Copa para whisky',pieza:'Copa para whisky',price:'Desde $85.000',desc:'Copa en cuerno con su soporte, también en cuerno, y un nombre tallado. En turquesa o en rojo.',img:[['copa-soporte-1','Copa blanca con tallado turquesa en un soporte de cuerno oscuro'],['copa-soporte-2','Copa oscura con tallado rojo en un soporte de cuerno claro']]},
-{id:'dijes',cat:'otras',wide:1,name:'Dijes de cuerno',kind:'Collares',pieza:'Dije en cuerno',desc:'Puntas de cuerno talladas con Vegvísir o runas, en cordón de cuero.',img:[['dijes','Dos collares con dijes de cuerno tallados, en cordón de cuero']]},
-{id:'mandibula',cat:'otras',lamp:1,name:'Lámpara de mandíbula',kind:'Lámpara de pared',pieza:'Otra pieza',desc:'Dos mandíbulas grabadas con espirales y runas abrazan un cuerno que se ilumina.',img:[['mandibula','Lámpara de pared con dos mandíbulas grabadas y un cuerno iluminado en el centro']]},
-{id:'hueso-natural',cat:'otras',lamp:1,name:'Hueso natural',kind:'Cráneo lámpara sin tallar',pieza:'Cráneo lámpara',desc:'Cráneo sin tallar que se enciende por dentro: la luz deja ver las vetas propias del hueso.',img:[['hueso-natural','Cráneo de toro sin tallar, encendido, con las vetas del hueso a la vista']]},
-{id:'craneo-natural',cat:'otras',name:'Cráneo natural',kind:'Cráneo con cuernos',pieza:'Otra pieza',desc:'Cráneo de toro natural con sus cuernos, para decorar tal como está o como base de tu diseño.',img:[['craneo-natural-1','Cráneo de toro natural con cuernos abiertos, sobre madera'],['craneo-natural-2','Cráneo de toro natural con cuernos altos, sobre madera']]},
-{id:'niebla-roja',cat:'otras',name:'Niebla roja',kind:'Cráneo de cabra con difusor',pieza:'Otra pieza',desc:'Cráneo de cabra sobre un difusor de aroma: luz roja por dentro y niebla que sale entre los huesos.',img:[['niebla-roja','Cráneo de cabra sobre un difusor encendido en rojo, con niebla']]}
+{id:'vegvisir-luz',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir, plumas talladas y cuernos que se iluminan',img:[['vegvisir-luz-1','Lámpara de cráneo con Vegvísir calado y cuernos iluminados, en el taller'],['vegvisir-luz-2','La misma lámpara de lado, colgada en la pared']]},
+{id:'encaje-luz',cat:'craneos',lamp:1,wide:1,pieza:L,kind:'Lámpara calada como encaje, con cuernos largos y cadena',img:[['encaje-luz-1','Lámpara de cráneo con calado tipo encaje encendida en la pared'],['encaje-luz-2','La misma lámpara vista de lado']]},
+{id:'mandala',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con mandala calado de la frente al hocico',img:[['mandala-1','Lámpara de cráneo de toro con mandala calado, encendida en la pared'],['mandala-2','La misma lámpara vista de lado']]},
+{id:'vegvisir-piedras',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir, anillo de runas y piedras verdes',img:[['vegvisir-piedras','Cráneo con Vegvísir, runas y piedras verdes encendido en el taller'],['vegvisir-esmeralda','Lámpara de cráneo con Vegvísir, piedras verdes, cuernos negros y cadena']]},
+{id:'triquetra',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con triquetra calada, anillo de runas y plumas',img:[['triquetra','Lámpara de cráneo con una triquetra calada y runas alrededor']]},
+{id:'vegvisir-celta',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir y nudos celtas hasta el hocico',img:[['vegvisir-celta','Cráneo lámpara con Vegvísir y nudos celtas, encendido en el taller']]},
+{id:'vegvisir-runas',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir, runas en la frente y cuernos de luz',img:[['vegvisir-runas','Lámpara de cráneo con Vegvísir calado y cuernos iluminados']]},
+{id:'anillo-runico',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir dentro de un anillo de runas',img:[['anillo-runico','Cráneo con Vegvísir y anillo de runas, encendido por dentro en el taller']]},
+{id:'vegvisir-pared',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con Vegvísir calado y cuernos negros con piel',img:[['vegvisir-pared','Lámpara de cráneo con Vegvísir encendida en la pared']]},
+{id:'vegvisir-estudio',cat:'craneos',lamp:1,wide:1,pieza:L,kind:'Lámpara con Vegvísir calado y hojas talladas',img:[['vegvisir-estudio','Lámpara de cráneo con Vegvísir sobre fondo oscuro']]},
+{id:'tribal-dorado',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con rostro tribal, acabado dorado y cuernos grabados en rojo',img:[['tribal-dorado','Cráneo dorado con un rostro tribal tallado y cuernos grabados en rojo']]},
+{id:'calado-espirales',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con calado de espirales y líneas',img:[['calado-espirales','Lámpara de cráneo con calado de espirales encendida en el taller']]},
+{id:'cuernos-rojos',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con espirales y plumas, cuernos con luz roja',img:[['cuernos-rojos','Lámpara de cráneo con cuernos iluminados en rojo']]},
+{id:'altar',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con tallado en la frente y cuernos que se encienden',img:[['altar','Lámpara de cráneo con cuernos encendidos sobre un altar con velas']]},
+{id:'encaje-blanco',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara calada en blanco, cuernos grabados con ángeles y base con el Valknut',img:[['encaje-blanco','Cráneo blanco calado tipo encaje, encendido, con cuernos grabados y base de madera']]},
+{id:'cuernos-de-luz',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con rosas y hojas talladas, cuernos que se iluminan',img:[['cuernos-de-luz','Lámpara de cráneo con los cuernos iluminados y rosas talladas']]},
+{id:'gallo-negro',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara negra con un gallo tallado y piedra turquesa',img:[['gallo-negro','Cráneo negro tallado con un gallo, piedra turquesa y cuernos encendidos']]},
+{id:'lampara-mesa',cat:'craneos',lamp:1,wide:1,pieza:L,kind:'Lámpara de mesa con Vegvísir calado entre los cuernos',img:[['lampara-mesa','Lámpara de mesa con el frontal del cráneo calado con un Vegvísir entre dos cuernos']]},
+{id:'negocio',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con el logo de tu negocio, sobre base de madera',img:[['negocio','Lámpara de cráneo tallado sobre una base de madera con el logo de un restaurante']]},
+{id:'a-pedido',cat:'craneos',lamp:1,pieza:L,kind:'Lámpara con nombre y emblema tallados a pedido',img:[['a-pedido','Cráneo lámpara con un nombre y un emblema tallados a pedido']]},
+{id:'buho-dorado',cat:'craneos',pieza:'Cráneo tallado',kind:'Búho en relieve con acabado dorado envejecido',img:[['buho-dorado','Cráneo con un búho tallado en relieve y acabado dorado']]},
+{id:'cuerno-odin',cat:'cuernos',pieza:'Cuerno vikingo',kind:'Valknut, Odín y nudos celtas tallados en rojo',img:[['cuerno-odin','Cuerno vikingo tallado con Valknut, el rostro de Odín y nudos celtas en rojo']]},
+{id:'cuerno-oso',cat:'cuernos',pieza:'Cuerno vikingo',kind:'Valknut y runas en rojo, con base de madera grabada con un oso',img:[['cuerno-oso-1','Cuerno vikingo con Valknut en rojo puesto en su base de madera'],['cuerno-oso-2','El cuerno junto a su base de madera grabada con un oso']]},
+{id:'cuerno-negro',cat:'cuernos',pieza:'Cuerno vikingo',kind:'Cuerno negro con Valknut y runas en rojo, con base de madera',img:[['cuerno-negro','Cuerno vikingo negro con Valknut y runas en rojo sobre base de madera']]},
+{id:'cuerno-sergio',cat:'cuernos',pieza:'Cuerno vikingo',kind:'Personalizado con nombre, en rojo y turquesa, con base',img:[['cuerno-sergio','Cuerno vikingo con el nombre Sergio tallado en rojo, en su base de madera']]},
+{id:'cuernos-base',cat:'cuernos',wide:1,pieza:'Cuerno vikingo',kind:'Tallados y pintados en turquesa, rojo o natural, con base de madera',img:[['copas-runicas','Ocho cuernos vikingos tallados con color turquesa y rojo, sobre bases de madera']]},
+{id:'cuerno-vegvisir',cat:'cuernos',pieza:'Cuerno vikingo',kind:'Valknut, Vegvísir, runas y cuervos en relieve',img:[['cuerno-vegvisir','Cuerno vikingo tallado con Valknut, Vegvísir y runas, en un soporte']]},
+{id:'cuerno-astas',cat:'cuernos',wide:1,pieza:'Cuerno vikingo',kind:'Cuerno natural sobre base de astas de venado',img:[['cuerno-astas','Cuerno sobre una base hecha con astas de venado']]},
+{id:'copa-soporte',cat:'copas',price:'Desde $85.000',pieza:'Copa en cuerno',kind:'Copa con soporte en cuerno y nombre tallado',img:[['copa-soporte-1','Copa blanca con tallado turquesa en un soporte de cuerno oscuro'],['copa-soporte-2','Copa oscura con tallado rojo en un soporte de cuerno claro']]},
+{id:'copas-negras',cat:'copas',price:'Desde $85.000',pieza:'Copa en cuerno',kind:'Copas negras con soporte en cuerno, talladas con runas',img:[['copas-negras','Dos copas negras en cuerno con soportes tallados con la palabra vikingos']]},
+{id:'copas-colgar',cat:'copas',wide:1,pieza:'Copa en cuerno',kind:'Copas para colgar, con cordón de cuero y Vegvísir o runas',img:[['dijes','Dos copas pequeñas de cuerno talladas, colgadas en cordón de cuero']]},
+{id:'natural-lampara',cat:'naturales',lamp:1,pieza:'Cráneo natural',kind:'Cráneo lámpara natural para personalizar a tu gusto',img:[['hueso-natural','Cráneo de toro natural encendido por dentro, con las vetas del hueso a la vista'],['natural-ojos','Cráneo natural en la pared, con luz que sale por los ojos']]},
+{id:'craneo-natural',cat:'naturales',pieza:'Cráneo natural',kind:'Cráneo de toro natural con sus cuernos',img:[['craneo-natural-1','Cráneo de toro natural con cuernos abiertos, sobre madera'],['craneo-natural-2','Cráneo de toro natural con cuernos altos, sobre madera']]},
+{id:'cabra-ronda',cat:'cabras',lamp:1,wide:1,pieza:'Cráneo de cabra',kind:'Lámpara sobre tronco redondo, con cuernos que se iluminan',img:[['cabra-ronda-1','Lámpara de cráneo de cabra sobre un tronco redondo, con los cuernos encendidos'],['cabra-ronda-2','La misma lámpara en las manos del artesano']]},
+{id:'cabra-familia',cat:'cabras',lamp:1,pieza:'Cráneo de cabra',kind:'Lámpara sobre tabla con el Árbol de la Vida y nombres grabados',img:[['cabra-familia','Lámpara de cráneo de cabra sobre una tabla grabada con el Árbol de la Vida y nombres']]},
+{id:'cabra-tronco',cat:'cabras',lamp:1,pieza:'Cráneo de cabra',kind:'Lámpara con cadena sobre tronco',img:[['cabra-tronco','Lámpara de cráneo de cabra con cadena sobre un tronco']]},
+{id:'niebla-roja',cat:'cabras',pieza:'Cráneo de cabra',kind:'Cráneo de cabra sobre difusor de aroma con luz roja',img:[['niebla-roja','Cráneo de cabra sobre un difusor encendido en rojo, con niebla']]},
+{id:'mandibula',cat:'mandibulas',lamp:1,pieza:'Lámpara en mandíbulas',kind:'Lámpara en mandíbulas de búfalo y cuerno de toro, con runas',img:[['mandibula-luz','Lámpara de pared con dos mandíbulas de búfalo grabadas y un cuerno de toro encendido'],['mandibulas-set','Cinco lámparas de mandíbula encendidas, con distintas runas'],['mandibula','Lámpara de mandíbulas sobre fondo blanco']]},
+{id:'baculo',cat:'baculos',pieza:'Báculo ancestral',kind:'Báculo ancestral con cráneo de cabra y huesos de zorro',img:[['baculo','Báculo de madera forrado en piel, con cráneo de cabra y huesos de zorro']]}
 ];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const priceOf=it=>it.price||PRICE[it.cat];
+const lineOf=it=>LINES[it.cat];
+const priceOf=it=>it.price||lineOf(it).price;
 const low=p=>p.startsWith('Precio')?'':p.charAt(0).toLowerCase()+p.slice(1);
+const sup=s=>esc(s).replace('®','<sup>®</sup>');
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const toastEl=$('#toast');let tTimer=0;
 const toast=m=>{toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tTimer);tTimer=setTimeout(()=>toastEl.classList.remove('on'),2800)};
@@ -354,38 +396,40 @@ const pd=k=>k==='·'?'M3 2.4v1.2M3 6.4v1.2':RN[k].map(p=>'M'+p[0]+' '+p[1]+'L'+p
 const keys=s=>{const out=[];for(const ch of s.toUpperCase().normalize('NFD').replace(/[̀-ͯ]/g,'')){if(ch===' '||ch==='·'){out.push(ch);continue}for(const x of ({C:'K',Q:'K',V:'W',Y:'J',X:'KS'}[ch]||ch))if(RN[x])out.push(x)}return out};
 const adv=c=>c===' '?5:c==='·'?6:7.6;
 const runeRow=(t,k)=>{let x=0,o='';for(const c of keys(t)){if(c!==' ')o+=`<path transform="translate(${x} 0)" d="${pd(c)}"/>`;x+=adv(c)}return `<svg viewBox="-1 -1 ${x} 12" width="${Math.round(x*k)}" height="${Math.round(12*k)}" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="square" aria-hidden="true">${o}</svg>`};
-{const R=228,cx=260,cy=260,y0=760,L1=y0-cy,LA=Math.PI*R,L=2*L1+LA,k=1.62,ph=keys('Cráneos Bulls · Arte después de la muerte · ');
-let s=14,o='',i=0;
-for(;;){const c=ph[i%ph.length],a=adv(c)*k;if(s+a>L-8)break;const m=s+a/2;let x,y,g;
-if(m<L1){x=cx-R;y=y0-m;g=-90}else if(m<L1+LA){const t=Math.PI+(m-L1)/R;x=cx+R*Math.cos(t);y=cy+R*Math.sin(t);g=Math.atan2(Math.cos(t),-Math.sin(t))*180/Math.PI}else{x=cx+R;y=cy+(m-L1-LA);g=90}
-if(c!==' ')o+=`<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${g.toFixed(1)}) scale(${k}) translate(-3 -5)" d="${pd(c)}"/>`;s+=a;i++}
+{const R=287,cx=320,cy=320,k=1.9,ph=keys('Cráneos Bulls · Arte después de la muerte · ');
+const one=ph.reduce((s,c)=>s+adv(c),0)*k,C=2*Math.PI*R,reps=Math.max(1,Math.floor(C/one)),f=C/(one*reps);
+let s=0,o='';
+for(let r=0;r<reps;r++)for(const c of ph){const a=adv(c)*k*f,t=Math.PI+(s+a/2)/R;
+if(c!==' '){const x=cx+R*Math.cos(t),y=cy+R*Math.sin(t),g=Math.atan2(Math.cos(t),-Math.sin(t))*180/Math.PI;
+o+=`<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${g.toFixed(1)}) scale(${k}) translate(-3 -5)" d="${pd(c)}"/>`}s+=a}
 const rb=document.getElementById('rb');if(rb)rb.innerHTML=o}
 document.querySelectorAll('.rn').forEach(e=>{e.innerHTML=`<svg viewBox="-1 -1 8 12" width="22" height="33" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="square"><path d="${pd(e.dataset.r)}"/></svg>`});
 $('#fRunes').innerHTML=runeRow('Cráneos Bulls',1.4);
 
 /* Mensaje de pedido */
 const F={pieza:$('#fPieza'),idea:$('#fIdea'),nombre:$('#fNombre'),ciudad:$('#fCiudad')};
-const PH={'Cráneo tallado':'un cráneo tallado','Cráneo lámpara':'un cráneo lámpara','Cuerno vikingo':'un cuerno vikingo','Copa para whisky':'una copa para whisky','Dije en cuerno':'un dije en cuerno','Otra pieza':'una pieza'};
+const PH={'Cráneo tallado':'un cráneo tallado','Cráneo lámpara':'un cráneo lámpara','Cuerno vikingo':'un cuerno vikingo','Copa en cuerno':'una copa en cuerno','Cráneo natural':'un cráneo natural','Cráneo de cabra':'una pieza con cráneo de cabra','Lámpara en mandíbulas':'una lámpara en mandíbulas','Báculo ancestral':'un báculo ancestral','Otra pieza':'una pieza'};
 let ref=null;
+const refText=it=>`${lineOf(it).name}, ${it.kind.charAt(0).toLowerCase()+it.kind.slice(1)}`;
 const buildMsg=()=>{
 const p=PH[F.pieza.value]||'una pieza',idea=F.idea.value.trim(),n=F.nombre.value.trim(),c=F.ciudad.value.trim();
 let t='Hola, Cráneos Bulls. ';
-if(ref){const pr=low(priceOf(ref));t+=`Me interesa ${p} como «${ref.name}»${pr?` (${pr})`:''}, que vi en su catálogo.`}else t+=`Quiero encargar ${p}.`;
+if(ref){const pr=low(priceOf(ref));t+=`Me interesa ${p} como esta pieza de su catálogo: ${refText(ref)}${pr?` (${pr})`:''}.`}else t+=`Quiero encargar ${p}.`;
 if(idea)t+=`\nMi idea: ${idea}`;
 if(n&&c)t+=`\nSoy ${n}, de ${c}.`;else if(n)t+=`\nSoy ${n}.`;else if(c)t+=`\nEscribo desde ${c}.`;
 return t+'\n¿Me pueden cotizar?'};
 const upd=()=>{const t=buildMsg();$('#msg').textContent=t;if(WHATSAPP){const w=$('#bWa');w.hidden=false;w.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`}
 store.set('cb-pedido',{pieza:F.pieza.value,idea:F.idea.value,nombre:F.nombre.value,ciudad:F.ciudad.value,ref:ref?ref.id:''})};
-const setRef=it=>{ref=it||null;if(ref){F.pieza.value=ref.pieza;$('#refName').textContent=ref.name}$('#ref').hidden=!ref;upd()};
+const setRef=it=>{ref=it||null;if(ref){F.pieza.value=ref.pieza;$('#refName').textContent=refText(ref)}$('#ref').hidden=!ref;upd()};
 const saved=store.get('cb-pedido');
-if(saved){for(const k in F)if(typeof saved[k]==='string'&&saved[k])F[k].value=saved[k];const it=ITEMS.find(i=>i.id===saved.ref);if(it){ref=it;$('#refName').textContent=it.name;$('#ref').hidden=false}}
-if(!F.pieza.value)F.pieza.value='Cráneo lámpara';
+if(saved){for(const k in F)if(typeof saved[k]==='string'&&saved[k])F[k].value=saved[k];const it=ITEMS.find(i=>i.id===saved.ref);if(it){ref=it;$('#refName').textContent=refText(it);$('#ref').hidden=false}}
+if(!F.pieza.value)F.pieza.value=L;
 Object.values(F).forEach(el=>el.addEventListener('input',upd));
 F.pieza.addEventListener('change',upd);
 $('#refX').addEventListener('click',()=>setRef(null));
 $('#bCopy').addEventListener('click',()=>copy(buildMsg()));
 $('#bIg').addEventListener('click',()=>copy(buildMsg()));
-$('#bReset').addEventListener('click',()=>{F.idea.value='';F.nombre.value='';F.ciudad.value='';F.pieza.value='Cráneo lámpara';setRef(null)});
+$('#bReset').addEventListener('click',()=>{F.idea.value='';F.nombre.value='';F.ciudad.value='';F.pieza.value=L;setRef(null)});
 $('#builder').addEventListener('submit',e=>e.preventDefault());
 upd();
 
@@ -393,8 +437,8 @@ upd();
 const grid=$('#grid'),chips=$('#chips');
 let filter='todo',list=ITEMS;
 const match=(it,f)=>f==='todo'||(f==='lamparas'?!!it.lamp:it.cat===f);
-const card=it=>{const w=!!it.wide;return `<button class="card${w?' wide':''}" type="button" data-id="${it.id}"><span class="media"><img src="img/c/${it.img[0][0]}.webp" alt="${esc(it.img[0][1])}" loading="lazy" decoding="async" width="${w?1050:600}" height="${w?700:800}">${it.img.length>1?`<span class="more">${it.img.length} fotos</span>`:''}</span><span class="cBody"><span class="cName">${esc(it.name)}</span><span class="cKind">${esc(it.kind)}</span><span class="price">${esc(priceOf(it))}</span></span></button>`};
-const idea=`<a class="card idea" href="#pedidos"><span class="media">${runeRow('Tu idea',3.4)}</span><span class="cBody"><span class="cName">Tu propio diseño</span><span class="cKind">Nombres, símbolos o escudos</span><span class="price">Cotízalo</span></span></a>`;
+const card=it=>{const w=!!it.wide;return `<button class="card${w?' wide':''}" type="button" data-id="${it.id}"><span class="media"><img src="img/c/${it.img[0][0]}.webp" alt="${esc(it.img[0][1])}" loading="lazy" decoding="async" width="${w?1050:600}" height="${w?700:800}">${it.img.length>1?`<span class="more">${it.img.length} fotos</span>`:''}</span><span class="cBody"><span class="cBrand">${sup(BRAND)}</span><span class="cName">${esc(lineOf(it).name)}</span><span class="cKind">${esc(it.kind)}</span><span class="price">${esc(priceOf(it))}</span></span></button>`};
+const idea=`<a class="card idea" href="#pedidos"><span class="media">${runeRow('Tu idea',3.4)}</span><span class="cBody"><span class="cBrand">${sup(BRAND)}</span><span class="cName">Tu propio diseño</span><span class="cKind">Nombres, símbolos, escudos o el logo de tu negocio</span><span class="price">Cotízalo</span></span></a>`;
 const render=()=>{list=ITEMS.filter(it=>match(it,filter));grid.innerHTML=list.map(card).join('')+idea;
 chips.querySelectorAll('.chip').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.f===filter));b.querySelector('span').textContent=ITEMS.filter(it=>match(it,b.dataset.f)).length})};
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){filter=b.dataset.f;render()}});
@@ -404,11 +448,11 @@ render();
 /* Ficha de cada pieza */
 const lb=$('#lb'),lbImg=$('#lbImg'),th=$('#lbThumbs');
 let cur=0,pic=0,back=null;
-const itemMsg=it=>{const p=low(priceOf(it));return `Hola, Cráneos Bulls. Me interesa una pieza como «${it.name}»${p?` (${p})`:''}, que vi en su catálogo. ¿Me pueden cotizar?`};
+const itemMsg=it=>{const p=low(priceOf(it));return `Hola, Cráneos Bulls. Me interesa esta pieza de su catálogo: ${refText(it)}${p?` (${p})`:''}. ¿Me pueden cotizar?`};
 const show=()=>{const it=list[cur],n=it.img[pic][0];
 lbImg.src=`img/c/${n}.webp`;lbImg.alt=it.img[pic][1];
 const f=new Image();f.onload=()=>{if(list[cur]===it&&it.img[pic][0]===n)lbImg.src=f.src};f.src=`img/f/${n}.webp`;
-$('#lbKind').textContent=it.kind;$('#lbName').textContent=it.name;$('#lbPrice').textContent=priceOf(it);$('#lbDesc').textContent=it.desc;
+$('#lbName').textContent=lineOf(it).name;$('#lbKind').textContent=it.kind;$('#lbPrice').textContent=priceOf(it);$('#lbBlurb').textContent=lineOf(it).blurb;
 th.innerHTML=it.img.length>1?it.img.map((m,i)=>`<button type="button" data-i="${i}" aria-label="Foto ${i+1} de ${it.img.length}" aria-current="${i===pic}"><img src="img/c/${m[0]}.webp" alt=""></button>`).join(''):'';
 $('#lbPrev').hidden=$('#lbNext').hidden=list.length<2;
 if(WHATSAPP){const w=$('#lbWa');w.hidden=false;w.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(itemMsg(it))}`}};
